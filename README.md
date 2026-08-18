@@ -1,3 +1,5 @@
+
+
 # DownloadTask
 ![](https://github.com/chenXming/DownloadTask/raw/master/download.gif)  
 
@@ -10,7 +12,7 @@
  * @param saveFileName 下载保存文件名
  * @param responseBlock 下载响应回调
  * @param processBlock 下载过程回调
- * @param didFinishedBlock 下载完成回调
+ * @param finishedBlock 下载完成回调
  */
 
 - (nullable WHC_DownloadOperation *)download:(nonnull NSString *)strUrl
